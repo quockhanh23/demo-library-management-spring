@@ -10,9 +10,11 @@ public interface PageBookService {
 
     void createPageBook(PageBook pageBook);
 
-    void createPageBooks(List<PageBook> pageBookList);
+    void updatePageBooks(List<PageBook> pageBookList);
 
     Page<PageBook> findAllPageBookByIdBook(Long idBook, Pageable pageable);
 
     PageBook findById(Long idPageBook);
+
+    void deletePageBook(Long idPageBook);
 }

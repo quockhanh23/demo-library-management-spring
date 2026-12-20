@@ -16,7 +16,9 @@ public class MemberDTO {
     private String name;
     private String email;
     private String phoneNumber;
+    private String avatar;
     private String status;
+    private String role;
     private Date createdAt;
     private Date updatedAt;
 }
